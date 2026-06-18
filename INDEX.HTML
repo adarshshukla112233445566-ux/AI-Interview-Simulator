@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Interview Simulator</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>🤖 AI Interview Simulator</h1>
+    <p>Practice interview & get your score</p>
+
+    <div class="card">
+      <h2 id="question">Click Start to Begin</h2>
+
+      <input type="text" id="answer" placeholder="Type your answer here...">
+
+      <div class="btns">
+        <button onclick="startInterview()">Start</button>
+        <button onclick="nextQuestion()">Next</button>
+        <button onclick="speakQuestion()">🔊 Speak</button>
+      </div>
+    </div>
+
+    <div class="scoreBox">
+      <h3>Score: <span id="score">0</span></h3>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>S
